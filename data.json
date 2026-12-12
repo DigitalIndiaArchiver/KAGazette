@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:31:37.038270+00:00",
+  "generated_at": "2026-12-12T19:46:07.109163+00:00",
   "repo": "DigitalIndiaArchiver/KAGazette",
   "branch": "main",
   "stats": {
@@ -299,12 +299,19 @@
     "recent_commits": [
       {
         "date": "2026-12-12",
+        "author": "srikanthlogic",
+        "subject": "data: enrich departments + description titles from IA descriptions; SoK HTML links in search",
+        "sha": "4ecc1e5"
+      },
+      {
+        "date": "2026-12-12",
         "author": "GazetteArchiver",
         "subject": "Initial commit: Karnataka Gazette archive (21,591 entries from Internet Archive)",
         "sha": "13a594e"
       }
     ],
     "contributors": {
+      "srikanthlogic": 1,
       "GazetteArchiver": 1
     }
   },
@@ -315,10 +322,10 @@
       "conclusion": null,
       "event": "push",
       "branch": "main",
-      "created_at": "2026-12-12T19:31:28Z",
+      "created_at": "2026-12-12T19:45:56Z",
       "duration_min": 0.1,
-      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49016630765",
-      "run_number": 1
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49018114967",
+      "run_number": 2
     },
     {
       "name": "Deploy GitHub Pages",
@@ -326,8 +333,41 @@
       "conclusion": null,
       "event": "push",
       "branch": "main",
-      "created_at": "2026-12-12T19:31:28Z",
+      "created_at": "2026-12-12T19:45:56Z",
       "duration_min": 0.1,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49018114880",
+      "run_number": 2
+    },
+    {
+      "name": "pages build and deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "branch": "gh-pages",
+      "created_at": "2026-12-12T19:35:19Z",
+      "duration_min": 0.4,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49017024942",
+      "run_number": 1
+    },
+    {
+      "name": "Datasette check",
+      "status": "completed",
+      "conclusion": "failure",
+      "event": "push",
+      "branch": "main",
+      "created_at": "2026-12-12T19:31:28Z",
+      "duration_min": 0.2,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49016630765",
+      "run_number": 1
+    },
+    {
+      "name": "Deploy GitHub Pages",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "push",
+      "branch": "main",
+      "created_at": "2026-12-12T19:31:28Z",
+      "duration_min": 0.2,
       "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49016629595",
       "run_number": 1
     }
@@ -335,18 +375,18 @@
   "artifacts": [
     {
       "file": "karnataka.db",
-      "size_bytes": 8687616,
-      "size": "8.3 MB",
-      "sha256": "f618b4b5b23c9fe723ecdbad6eb5043a500bb04b39c98cd6805b9c5ea5e6a186",
+      "size_bytes": 12218368,
+      "size": "11.7 MB",
+      "sha256": "2fb4a03771d0988ba85cf653129bb92149e312b436a986d8c9dbdd896121df09",
       "modified_in_git": null,
       "url": "artifacts/karnataka.db",
       "kind": "SQLite DB"
     },
     {
       "file": "entries.csv",
-      "size_bytes": 4309776,
-      "size": "4.1 MB",
-      "sha256": "2e2e8c3039b19e1f247c9e1fd7588b3985524e46bf5f604b9309e8549fa568ab",
+      "size_bytes": 4808371,
+      "size": "4.6 MB",
+      "sha256": "1b8baac6077a7d1838181610e06e439a08a1a01bdff9a5ea41ea12a9fc7ce7bd",
       "modified_in_git": null,
       "url": "artifacts/entries.csv",
       "kind": "CSV export"
