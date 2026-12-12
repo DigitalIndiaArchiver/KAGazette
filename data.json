@@ -1,0 +1,374 @@
+{
+  "generated_at": "2026-12-12T19:31:37.038270+00:00",
+  "repo": "DigitalIndiaArchiver/KAGazette",
+  "branch": "main",
+  "stats": {
+    "total": 21591,
+    "live": 0,
+    "dead404": 0,
+    "unchecked": 21591,
+    "last_checked": null,
+    "date_min": "2001-04-20",
+    "date_max": "2026-12-11",
+    "by_year": [
+      {
+        "year": 2001,
+        "total": 28,
+        "live": 0,
+        "unchecked": 28,
+        "dead404": 0
+      },
+      {
+        "year": 2002,
+        "total": 28,
+        "live": 0,
+        "unchecked": 28,
+        "dead404": 0
+      },
+      {
+        "year": 2003,
+        "total": 35,
+        "live": 0,
+        "unchecked": 35,
+        "dead404": 0
+      },
+      {
+        "year": 2004,
+        "total": 30,
+        "live": 0,
+        "unchecked": 30,
+        "dead404": 0
+      },
+      {
+        "year": 2005,
+        "total": 29,
+        "live": 0,
+        "unchecked": 29,
+        "dead404": 0
+      },
+      {
+        "year": 2006,
+        "total": 29,
+        "live": 0,
+        "unchecked": 29,
+        "dead404": 0
+      },
+      {
+        "year": 2007,
+        "total": 29,
+        "live": 0,
+        "unchecked": 29,
+        "dead404": 0
+      },
+      {
+        "year": 2008,
+        "total": 30,
+        "live": 0,
+        "unchecked": 30,
+        "dead404": 0
+      },
+      {
+        "year": 2009,
+        "total": 271,
+        "live": 0,
+        "unchecked": 271,
+        "dead404": 0
+      },
+      {
+        "year": 2010,
+        "total": 432,
+        "live": 0,
+        "unchecked": 432,
+        "dead404": 0
+      },
+      {
+        "year": 2011,
+        "total": 436,
+        "live": 0,
+        "unchecked": 436,
+        "dead404": 0
+      },
+      {
+        "year": 2012,
+        "total": 464,
+        "live": 0,
+        "unchecked": 464,
+        "dead404": 0
+      },
+      {
+        "year": 2013,
+        "total": 417,
+        "live": 0,
+        "unchecked": 417,
+        "dead404": 0
+      },
+      {
+        "year": 2014,
+        "total": 418,
+        "live": 0,
+        "unchecked": 418,
+        "dead404": 0
+      },
+      {
+        "year": 2015,
+        "total": 404,
+        "live": 0,
+        "unchecked": 404,
+        "dead404": 0
+      },
+      {
+        "year": 2016,
+        "total": 373,
+        "live": 0,
+        "unchecked": 373,
+        "dead404": 0
+      },
+      {
+        "year": 2017,
+        "total": 375,
+        "live": 0,
+        "unchecked": 375,
+        "dead404": 0
+      },
+      {
+        "year": 2018,
+        "total": 347,
+        "live": 0,
+        "unchecked": 347,
+        "dead404": 0
+      },
+      {
+        "year": 2019,
+        "total": 343,
+        "live": 0,
+        "unchecked": 343,
+        "dead404": 0
+      },
+      {
+        "year": 2020,
+        "total": 2239,
+        "live": 0,
+        "unchecked": 2239,
+        "dead404": 0
+      },
+      {
+        "year": 2021,
+        "total": 2918,
+        "live": 0,
+        "unchecked": 2918,
+        "dead404": 0
+      },
+      {
+        "year": 2022,
+        "total": 2302,
+        "live": 0,
+        "unchecked": 2302,
+        "dead404": 0
+      },
+      {
+        "year": 2023,
+        "total": 2346,
+        "live": 0,
+        "unchecked": 2346,
+        "dead404": 0
+      },
+      {
+        "year": 2024,
+        "total": 2081,
+        "live": 0,
+        "unchecked": 2081,
+        "dead404": 0
+      },
+      {
+        "year": 2025,
+        "total": 2774,
+        "live": 0,
+        "unchecked": 2774,
+        "dead404": 0
+      },
+      {
+        "year": 2026,
+        "total": 2413,
+        "live": 0,
+        "unchecked": 2413,
+        "dead404": 0
+      }
+    ],
+    "by_series": [
+      {
+        "series": "karnataka_d",
+        "n": 9510
+      },
+      {
+        "series": "karnataka_eo",
+        "n": 7367
+      },
+      {
+        "series": "karnataka_new",
+        "n": 3851
+      },
+      {
+        "series": "gaz",
+        "n": 667
+      },
+      {
+        "series": "karnataka_w",
+        "n": 196
+      }
+    ],
+    "years": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ]
+  },
+  "activity": {
+    "commits_by_month": [
+      {
+        "month": "2025-12",
+        "commits": 0
+      },
+      {
+        "month": "2026-01",
+        "commits": 0
+      },
+      {
+        "month": "2026-02",
+        "commits": 0
+      },
+      {
+        "month": "2026-03",
+        "commits": 0
+      },
+      {
+        "month": "2026-04",
+        "commits": 0
+      },
+      {
+        "month": "2026-05",
+        "commits": 0
+      },
+      {
+        "month": "2026-06",
+        "commits": 0
+      },
+      {
+        "month": "2026-07",
+        "commits": 0
+      },
+      {
+        "month": "2026-08",
+        "commits": 0
+      },
+      {
+        "month": "2026-09",
+        "commits": 0
+      },
+      {
+        "month": "2026-10",
+        "commits": 0
+      },
+      {
+        "month": "2026-11",
+        "commits": 0
+      }
+    ],
+    "recent_commits": [
+      {
+        "date": "2026-12-12",
+        "author": "GazetteArchiver",
+        "subject": "Initial commit: Karnataka Gazette archive (21,591 entries from Internet Archive)",
+        "sha": "13a594e"
+      }
+    ],
+    "contributors": {
+      "GazetteArchiver": 1
+    }
+  },
+  "runs": [
+    {
+      "name": "Datasette check",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "branch": "main",
+      "created_at": "2026-12-12T19:31:28Z",
+      "duration_min": 0.1,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49016630765",
+      "run_number": 1
+    },
+    {
+      "name": "Deploy GitHub Pages",
+      "status": "in_progress",
+      "conclusion": null,
+      "event": "push",
+      "branch": "main",
+      "created_at": "2026-12-12T19:31:28Z",
+      "duration_min": 0.1,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49016629595",
+      "run_number": 1
+    }
+  ],
+  "artifacts": [
+    {
+      "file": "karnataka.db",
+      "size_bytes": 8687616,
+      "size": "8.3 MB",
+      "sha256": "f618b4b5b23c9fe723ecdbad6eb5043a500bb04b39c98cd6805b9c5ea5e6a186",
+      "modified_in_git": null,
+      "url": "artifacts/karnataka.db",
+      "kind": "SQLite DB"
+    },
+    {
+      "file": "entries.csv",
+      "size_bytes": 4309776,
+      "size": "4.1 MB",
+      "sha256": "2e2e8c3039b19e1f247c9e1fd7588b3985524e46bf5f604b9309e8549fa568ab",
+      "modified_in_git": null,
+      "url": "artifacts/entries.csv",
+      "kind": "CSV export"
+    }
+  ],
+  "state": {
+    "slug": "karnataka",
+    "name": "Karnataka Gazette",
+    "local_name": "\u0c95\u0cb0\u0ccd\u0ca8\u0cbe\u0c9f\u0c95 \u0c97\u0cc6\u0c9c\u0cc6\u0c9f\u0ccd",
+    "repo": "DigitalIndiaArchiver/KAGazette",
+    "portal_url": "https://erajyapatra.karnataka.gov.in/",
+    "languages": "",
+    "html_base_url": "https://egazette.servantsofknowledge.in/details/",
+    "html_prefixes": [
+      "in.gazette.karnataka_new."
+    ],
+    "prefixes": [
+      "in.gazette.karnataka_new.",
+      "in.gazette.karnataka_d.",
+      "in.gazette.karnataka_eo.",
+      "in.gazette.karnataka_w.",
+      "in.gov.karn.gaz."
+    ]
+  }
+}

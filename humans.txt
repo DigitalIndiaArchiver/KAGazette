@@ -1,0 +1,4 @@
+Karnataka Gazette
+Repository: https://github.com/DigitalIndiaArchiver/KAGazette
+Source: https://erajyapatra.karnataka.gov.in/
+Preservation: Internet Archive (gazetteofindia)

@@ -1,0 +1,17 @@
+# Karnataka Gazette
+
+> Karnataka Gazette (ಕರ್ನಾಟಕ ಗೆಜೆಟ್) — 21,591 entries, 2001–2026, preserved via the Internet Archive (collection gazetteofindia). 0 live.
+
+## Pages
+- [Homepage](https://DigitalIndiaArchiver.github.io/KAGazette/)
+- [Dashboard](https://DigitalIndiaArchiver.github.io/KAGazette/dashboard.html)
+- [Repository](https://github.com/DigitalIndiaArchiver/KAGazette)
+
+## Data downloads
+- [SQLite database](https://DigitalIndiaArchiver.github.io/KAGazette/artifacts/karnataka.db)
+- [Entries CSV](https://DigitalIndiaArchiver.github.io/KAGazette/artifacts/entries.csv)
+- [Machine-readable stats (JSON)](https://DigitalIndiaArchiver.github.io/KAGazette/data.json)
+- [Search index JSON](https://DigitalIndiaArchiver.github.io/KAGazette/search-index.json)
+
+## Citation
+Karnataka Gazette — https://DigitalIndiaArchiver.github.io/KAGazette/ — Documents are published by the Government of Karnataka; code is MIT licensed. Independent archive, not an official website.
