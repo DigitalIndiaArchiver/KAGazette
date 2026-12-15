@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T01:50:39.049066+00:00",
+  "generated_at": "2026-12-15T02:01:18.282973+00:00",
   "repo": "DigitalIndiaArchiver/KAGazette",
   "branch": "main",
   "stats": {
-    "total": 21591,
-    "live": 0,
+    "total": 21596,
+    "live": 1102,
     "dead404": 0,
-    "unchecked": 21591,
-    "last_checked": null,
+    "unchecked": 18596,
+    "last_checked": "2026-12-15T01:10:57.802040+00:00",
     "date_min": "2001-04-20",
-    "date_max": "2026-12-11",
+    "date_max": "2026-12-14",
     "by_year": [
       {
         "year": 2001,
@@ -70,64 +70,64 @@
       {
         "year": 2009,
         "total": 271,
-        "live": 0,
-        "unchecked": 271,
+        "live": 93,
+        "unchecked": 31,
         "dead404": 0
       },
       {
         "year": 2010,
         "total": 432,
-        "live": 0,
-        "unchecked": 432,
+        "live": 132,
+        "unchecked": 26,
         "dead404": 0
       },
       {
         "year": 2011,
         "total": 436,
-        "live": 0,
-        "unchecked": 436,
+        "live": 144,
+        "unchecked": 53,
         "dead404": 0
       },
       {
         "year": 2012,
         "total": 464,
-        "live": 0,
-        "unchecked": 464,
+        "live": 121,
+        "unchecked": 85,
         "dead404": 0
       },
       {
         "year": 2013,
         "total": 417,
-        "live": 0,
-        "unchecked": 417,
+        "live": 114,
+        "unchecked": 50,
         "dead404": 0
       },
       {
         "year": 2014,
         "total": 418,
-        "live": 0,
-        "unchecked": 418,
+        "live": 132,
+        "unchecked": 49,
         "dead404": 0
       },
       {
         "year": 2015,
         "total": 404,
-        "live": 0,
-        "unchecked": 404,
+        "live": 114,
+        "unchecked": 49,
         "dead404": 0
       },
       {
         "year": 2016,
         "total": 373,
-        "live": 0,
-        "unchecked": 373,
+        "live": 146,
+        "unchecked": 48,
         "dead404": 0
       },
       {
         "year": 2017,
         "total": 375,
-        "live": 0,
-        "unchecked": 375,
+        "live": 106,
+        "unchecked": 199,
         "dead404": 0
       },
       {
@@ -188,20 +188,20 @@
       },
       {
         "year": 2026,
-        "total": 2413,
+        "total": 2418,
         "live": 0,
-        "unchecked": 2413,
+        "unchecked": 2418,
         "dead404": 0
       }
     ],
     "by_series": [
       {
         "series": "karnataka_d",
-        "n": 9510
+        "n": 9513
       },
       {
         "series": "karnataka_eo",
-        "n": 7367
+        "n": 7369
       },
       {
         "series": "karnataka_new",
@@ -298,6 +298,12 @@
     ],
     "recent_commits": [
       {
+        "date": "2026-12-15",
+        "author": "GazetteArchiver Bot",
+        "subject": "Auto-refresh: 2026-12-15",
+        "sha": "4b70691"
+      },
+      {
         "date": "2026-12-13",
         "author": "srikanthlogic",
         "subject": "build: lazy embeddings import (match template)",
@@ -336,6 +342,7 @@
     ],
     "contributors": {
       "srikanthlogic": 5,
+      "GazetteArchiver Bot": 1,
       "GazetteArchiver": 1
     }
   },
@@ -344,10 +351,43 @@
       "name": "Deploy GitHub Pages",
       "status": "in_progress",
       "conclusion": null,
+      "event": "workflow_run",
+      "branch": "main",
+      "created_at": "2026-12-15T02:01:05Z",
+      "duration_min": 0.1,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49443183729",
+      "run_number": 5
+    },
+    {
+      "name": "Weekly Gazette Refresh",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "branch": "main",
+      "created_at": "2026-12-15T01:10:41Z",
+      "duration_min": 50.4,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49435883836",
+      "run_number": 1
+    },
+    {
+      "name": "pages build and deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "event": "dynamic",
+      "branch": "gh-pages",
+      "created_at": "2026-12-13T01:50:43Z",
+      "duration_min": 0.4,
+      "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49053225129",
+      "run_number": 3
+    },
+    {
+      "name": "Deploy GitHub Pages",
+      "status": "completed",
+      "conclusion": "success",
       "event": "push",
       "branch": "main",
       "created_at": "2026-12-13T01:50:15Z",
-      "duration_min": 0.1,
+      "duration_min": 0.6,
       "html_url": "https://github.com/DigitalIndiaArchiver/KAGazette/actions/runs/49053181103",
       "run_number": 4
     },
@@ -432,21 +472,30 @@
   "artifacts": [
     {
       "file": "karnataka.db",
-      "size_bytes": 12218368,
-      "size": "11.7 MB",
-      "sha256": "579cedf8da891cfaa02c600bc0832b23e5cd369b79aedb6643d73ef6f7d279e1",
+      "size_bytes": 12406784,
+      "size": "11.8 MB",
+      "sha256": "b62f91a874be19553ddfdf6094fd45a7665b6e0b83ddf23174cb10fa6d34cb9e",
       "modified_in_git": null,
       "url": "artifacts/karnataka.db",
       "kind": "SQLite DB"
     },
     {
       "file": "entries.csv",
-      "size_bytes": 4808371,
-      "size": "4.6 MB",
-      "sha256": "1b8baac6077a7d1838181610e06e439a08a1a01bdff9a5ea41ea12a9fc7ce7bd",
+      "size_bytes": 4912669,
+      "size": "4.7 MB",
+      "sha256": "972cfa9c3f32541a8543049eeebfd4fa8d5e515c8866535213131a47ac10cabc",
       "modified_in_git": null,
       "url": "artifacts/entries.csv",
       "kind": "CSV export"
+    },
+    {
+      "file": "REPORT.txt",
+      "size_bytes": 1699,
+      "size": "1.7 KB",
+      "sha256": "68052d2dacc4719374066dc196a433b499c68c0277f214f86491745b82d435cc",
+      "modified_in_git": null,
+      "url": "artifacts/REPORT.txt",
+      "kind": "Report"
     }
   ],
   "state": {
@@ -469,8 +518,8 @@
     ]
   },
   "embeddings": {
-    "documents": 21591,
+    "documents": 21596,
     "issuers": 54,
-    "embeddings_bytes": 5527296
+    "embeddings_bytes": 5528576
   }
 }
